@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "wechat-mp": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/.gemini/config/plugins/wechat-mp/server/index.mjs"
+      ],
+      "env": {
+        "WECHAT_APP_ID": "YOUR_WECHAT_APP_ID",
+        "WECHAT_APP_SECRET": "YOUR_WECHAT_APP_SECRET"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "wechat-mp",
+  "displayName": "WeChat Official Account (微信公众号)",
+  "version": "0.1.0",
+  "description": "WeChat Official Account (微信公众号) plugin for Antigravity: manage drafts, upload article/cover images, and fetch WeChat Shop product card DOM structures.",
+  "repository": "https://github.com/fatelei/antigravity-plugin-wechat-mp",
+  "suggestedPrompts": [
+    "Write a WeChat Official Account article and save it directly to my draft box",
+    "List the 10 most recent drafts in my WeChat Official Account",
+    "Fetch the product card DOM for a product ID and insert it into a draft"
+  ]
+}
